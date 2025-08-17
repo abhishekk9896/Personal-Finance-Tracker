@@ -1,0 +1,41 @@
+{
+    "income": 45500.0,
+    "expenses": [
+        {
+            "description": "Groceries",
+            "amount": 150.0,
+            "category": "Food"
+        },
+        {
+            "description": "Rent",
+            "amount": 1000.0,
+            "category": "Housing"
+        },
+        {
+            "description": "Utilities",
+            "amount": 200.0,
+            "category": "Bills"
+        },
+        {
+            "description": "Dinner",
+            "amount": 50.0,
+            "category": "Food"
+        },
+        {
+            "description": "shopping",
+            "amount": 2500.0,
+            "category": "clothes"
+        },
+        {
+            "description": "protien",
+            "amount": 50000.0,
+            "category": "groceries"
+        },
+        {
+            "description": "protien",
+            "amount": 50000.0,
+            "category": "groceries"
+        }
+    ],
+    "savings": -58400.0
+}
